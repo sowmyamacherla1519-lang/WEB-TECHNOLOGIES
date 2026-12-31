@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Movie Ticket Booking</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            padding: 20px;
+        }
+        .container {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+        input, select {
+            width: 95%;
+            padding: 8px;
+        }
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Movie Ticket Booking</h1>
+
+        <form>
+            <label>Name</label><br>
+            <input type="text" placeholder="Enter your name" required>
+            <br><br>
+
+            <label>Email</label><br>
+            <input type="email" placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Mobile Number</label><br>
+            <input type="tel" placeholder="Enter mobile number">
+            <br><br>
+
+            <label>Select Movie</label><br>
+            <select required>
+                <option value="">Choose a movie</option>
+                <option>Animal</option>
+                <option>Gang Leader</option>
+                <option>Salaar</option>
+            </select>
+            <br><br>
+
+            <label>Select Date</label><br>
+            <input type="date" required>
+            <br><br>
+
+            <label>Show Time</label><br>
+            <select>
+                <option>10:00 AM</option>
+                <option>2:00 PM</option>
+                <option>6:00 PM</option>
+                <option>9:30 PM</option>
+            </select>
+            <br><br>
+
+            <label>Select Seats</label><br>
+            <input type="checkbox"> A1
+            <input type="checkbox"> A2
+            <input type="checkbox"> A3
+            <input type="checkbox"> A4
+            <br><br>
+
+            <input type="checkbox"> B1
+            <input type="checkbox"> B2
+            <input type="checkbox"> B3
+            <input type="checkbox"> B4
+            <br><br>
+
+            <button type="submit">Book</button>
+            <button type="reset">Reset</button>
+        </form>
+    </div>
+
+</body>
+</html>

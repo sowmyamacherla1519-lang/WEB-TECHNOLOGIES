@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lavender;
+            padding: 20px;
+        }
+        .container {
+            background-color: white;
+            width: 450px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: purple;
+        }
+        input, select, textarea {
+            padding: 8px;
+            width: 95%;
+        }
+        button {
+            background-color: purple;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Job Application</h1>
+
+        <form>
+            <label>First Name:</label><br>
+            <input type="text" placeholder="Enter first name" required>
+            <br><br>
+
+            <label>Last Name:</label><br>
+            <input type="text" placeholder="Enter last name" required>
+            <br><br>
+
+            <label>E-mail:</label><br>
+            <input type="email" placeholder="Enter email" required>
+            <br><br>
+
+            <label>Mobile Number:</label><br>
+            <input type="tel" placeholder="Enter mobile number">
+            <br><br>
+
+            <label>Skills</label><br>
+            <input type="checkbox"> Python<br>
+            <input type="checkbox"> Backend Frameworks<br>
+            <input type="checkbox"> Java<br>
+            <input type="checkbox"> Frontend<br>
+            <input type="checkbox"> Databases<br>
+            <input type="checkbox"> JavaScript<br>
+            <br>
+
+            <label>Select Job Role</label><br>
+            <select required>
+                <option value="">Select one</option>
+                <option>Front-End Developer</option>
+                <option>Back-End Developer</option>
+                <option>Full-Stack Developer</option>
+                <option>Data Analyst</option>
+                <option>Security Analyst</option>
+            </select>
+            <br><br>
+
+            <label>Upload File:</label><br>
+            <input type="file">
+            <br><br>
+
+            <label>Self Introduction</label><br>
+            <textarea rows="5" placeholder="Tell us about yourself"></textarea>
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </div>
+
+</body>
+</html>
